@@ -4,6 +4,8 @@ from tkinter import messagebox
 import time
 
 def take_screenshot():
+    messagebox.showwarning("Waiting...", "Screenshot will be taken in 10 seconds...")
+    time.sleep(10)
     timestamp = time.strftime("%Y-%m-%d_%H-%M-%S")
     fileName = f"screenshot_{timestamp}.png"
     screenshot = pyautogui.screenshot()
